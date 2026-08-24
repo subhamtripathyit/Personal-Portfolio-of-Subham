@@ -40,7 +40,7 @@ export function Projects() {
             <em>brought to life.</em>
           </h2>
           <a className="text-link" href="#contact">
-            Start a project <Arrow diagonal />
+            Start a Project <Arrow diagonal />
           </a>
         </div>
       </div>
